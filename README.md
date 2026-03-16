@@ -1,16 +1,19 @@
-## Hi there 👋
+# James Gatewood ⚡
 
-<!--
-**JamesGatewood/JamesGatewood** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Systems Architect & Founder @ [Amplified Reach](https://amplyfiedreach.com) 🌐
 
-Here are some ideas to get you started:
+Turning complex tech into streamlined operations. I specialize in building "single source of truth" environments for small to mid-sized businesses.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Core Focus
+* 🏗️ **Infrastructure:** Managed Hosting, SSL, & Security via [Amplified Hosting](https://hosting.amplyfiedreach.com).
+* ⚙️ **Operations:** Designing deep-logic onboarding flows & custom CRM ecosystems.
+* 🎨 **Development:** High-performance Divi-based digital foundations.
+
+### 🚀 The Mission
+Helping business owners get back to what they love by automating the rest. **Launch Simply. Shine Bright.**
+
+---
+
+#### 📍 Based in Ohio | 💎 Delivering Clarity, Consistency, & Confidence.
